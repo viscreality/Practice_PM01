@@ -1,0 +1,4 @@
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyApp\PharmacyApp\obj\Debug\net10.0\PharmacyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyApp\PharmacyApp\obj\Debug\net10.0\PharmacyApp.AssemblyInfoInputs.cache
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyApp\PharmacyApp\obj\Debug\net10.0\PharmacyApp.AssemblyInfo.cs
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyApp\PharmacyApp\obj\Debug\net10.0\PharmacyApp.csproj.CoreCompileInputs.cache

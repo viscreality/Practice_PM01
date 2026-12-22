@@ -1,0 +1,55 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="Sales" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="Sales">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="Id" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" type="xs:int" minOccurs="0" />
+                <xs:element name="Препарат" type="xs:string" minOccurs="0" />
+                <xs:element name="Цена" type="xs:double" minOccurs="0" />
+                <xs:element name="Кол-во" type="xs:int" minOccurs="0" />
+                <xs:element name="Скидка" type="xs:string" minOccurs="0" />
+                <xs:element name="Итого" type="xs:double" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <Sales>
+    <Id>1</Id>
+    <Препарат>Нурофен</Препарат>
+    <Цена>320</Цена>
+    <Кол-во>1</Кол-во>
+    <Скидка>Нет</Скидка>
+    <Итого>320</Итого>
+  </Sales>
+  <Sales>
+    <Id>2</Id>
+    <Препарат>Нурофен</Препарат>
+    <Цена>320</Цена>
+    <Кол-во>1</Кол-во>
+    <Скидка>Нет</Скидка>
+    <Итого>320</Итого>
+  </Sales>
+  <Sales>
+    <Id>4</Id>
+    <Препарат>Амоксиклав</Препарат>
+    <Цена>540</Цена>
+    <Кол-во>1</Кол-во>
+    <Скидка>Нет</Скидка>
+    <Итого>540</Итого>
+  </Sales>
+  <Sales>
+    <Id>5</Id>
+    <Препарат>Супрастин</Препарат>
+    <Цена>210</Цена>
+    <Кол-во>10</Кол-во>
+    <Скидка>Нет</Скидка>
+    <Итого>2100</Итого>
+  </Sales>
+</NewDataSet>

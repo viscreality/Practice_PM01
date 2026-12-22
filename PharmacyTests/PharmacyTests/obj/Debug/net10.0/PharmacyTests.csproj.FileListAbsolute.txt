@@ -1,0 +1,16 @@
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\bin\Debug\net10.0\PharmacyTests.exe
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\bin\Debug\net10.0\PharmacyTests.deps.json
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\bin\Debug\net10.0\PharmacyTests.runtimeconfig.json
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\bin\Debug\net10.0\PharmacyTests.runtimeconfig.dev.json
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\bin\Debug\net10.0\PharmacyTests.dll
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\bin\Debug\net10.0\PharmacyTests.pdb
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\PharmacyTests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\PharmacyTests.AssemblyInfoInputs.cache
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\PharmacyTests.AssemblyInfo.cs
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\PharmacyTests.csproj.CoreCompileInputs.cache
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\PharmacyTests.dll
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\refint\PharmacyTests.dll
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\PharmacyTests.pdb
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\PharmacyTests.genruntimeconfig.cache
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\ref\PharmacyTests.dll
+C:\Users\NEO\Desktop\Practice_PM01\PharmacyTests\PharmacyTests\obj\Debug\net10.0\Pharmacy.0C3CA340.Up2Date

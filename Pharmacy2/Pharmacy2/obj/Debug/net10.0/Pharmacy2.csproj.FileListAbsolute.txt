@@ -1,0 +1,16 @@
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.AssemblyInfoInputs.cache
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.AssemblyInfo.cs
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.csproj.CoreCompileInputs.cache
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\bin\Debug\net10.0\Pharmacy2.exe
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\bin\Debug\net10.0\Pharmacy2.deps.json
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\bin\Debug\net10.0\Pharmacy2.runtimeconfig.json
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\bin\Debug\net10.0\Pharmacy2.runtimeconfig.dev.json
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\bin\Debug\net10.0\Pharmacy2.dll
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\bin\Debug\net10.0\Pharmacy2.pdb
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.dll
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\refint\Pharmacy2.dll
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.pdb
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.genruntimeconfig.cache
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\ref\Pharmacy2.dll
+C:\Users\NEO\Desktop\Practice_PM01\Pharmacy2\Pharmacy2\obj\Debug\net10.0\Pharmacy2.csproj.Up2Date
